@@ -3,8 +3,10 @@
     "id": 1,
     "name": "Kayo",
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu3av7wTh6_Hi23aaDYDfDUJrqB8Udr6OZhQ&s",
-    "streamUrl": "",
-    "clearKeys": {},
+    "streamUrl": "https://dck1-fs-live.dtcdn.dazn.com/out/v1/814bffb9b389f652/38970a6e3f6f42b5a0ef07ad51a68d0c/index.mpd",
+    "clearKeys": {
+      "f1f97a734b1752ae9c3639310b105278": "57e0135e10a8ed3246b8306ada268954"
+    },
     "cookieHeader": ""
   },
   {
