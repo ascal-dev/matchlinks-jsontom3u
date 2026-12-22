@@ -53,9 +53,9 @@
     "id": 6,
     "name": "Willow by Cricbuzz",
     "logo": "https://static.toiimg.com/thumb/imgsize-23456,msid-108693639,width-600,resizemode-4/108693639.jpg",
-    "streamUrl": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd",
+    "streamUrl": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fvjj4kn51c/out/v1/e544a3a6c4934913b9782c2c79f30e5b/cenc.mpd",
     "clearKeys": {
-      "3630a97ffaca4d3c0583544bea59ceab": "de1207365f0e033854e6320284c46436"
+      "9462863cec81e52e085be6f0f34e9a74": "becb52bf23db292ea249e5417d396f24"
     },
     "cookieHeader": ""
   },
